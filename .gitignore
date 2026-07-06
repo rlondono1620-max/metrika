@@ -1,0 +1,27 @@
+# Secretos — jamás al repo
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Bases locales y artefactos
+metrika.db
+*.db
+
+# Vercel
+.vercel
+
+# SO / editor
+.DS_Store
+Thumbs.db
